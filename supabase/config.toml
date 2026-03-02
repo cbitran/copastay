@@ -1,0 +1,13 @@
+project_id = "copacabana-stay-local"
+
+[functions.send-reservation-notification]
+verify_jwt = false
+
+[functions.process-payment]
+verify_jwt = true
+
+[functions.chat-assistant]
+verify_jwt = false
+
+[functions.lookup-user-by-email]
+verify_jwt = true

@@ -1,0 +1,1 @@
+ALTER TABLE public.availability ADD CONSTRAINT availability_date_unique UNIQUE (date);

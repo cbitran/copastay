@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 210 29% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 29% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 29% 15%;
+
+    --primary: 199 78% 38%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 36 45% 93%;
+    --secondary-foreground: 210 29% 15%;
+
+    --muted: 210 20% 96%;
+    --muted-foreground: 210 10% 50%;
+
+    --accent: 36 60% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 210 20% 90%;
+    --input: 210 20% 90%;
+    --ring: 199 78% 38%;
+
+    --radius: 0.75rem;
+
+    --ocean: 199 78% 38%;
+    --ocean-light: 199 60% 92%;
+    --ocean-dark: 199 78% 28%;
+    --sand: 36 45% 93%;
+    --sand-dark: 36 30% 70%;
+    --gold: 36 60% 50%;
+    --gold-light: 36 60% 90%;
+
+    --font-display: 'Montserrat', sans-serif;
+    --font-body: 'Open Sans', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 210 29% 10%;
+    --foreground: 40 33% 95%;
+    --card: 210 29% 13%;
+    --card-foreground: 40 33% 95%;
+    --popover: 210 29% 13%;
+    --popover-foreground: 40 33% 95%;
+    --primary: 199 78% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 20% 18%;
+    --secondary-foreground: 40 33% 95%;
+    --muted: 210 20% 18%;
+    --muted-foreground: 210 10% 60%;
+    --accent: 36 60% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 210 20% 20%;
+    --input: 210 20% 20%;
+    --ring: 199 78% 50%;
+    --ocean: 199 78% 50%;
+    --ocean-light: 199 60% 20%;
+    --ocean-dark: 199 78% 40%;
+    --sand: 36 30% 18%;
+    --sand-dark: 36 30% 40%;
+    --gold: 36 60% 55%;
+    --gold-light: 36 60% 25%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-gradient-ocean {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(var(--ocean)), hsl(var(--ocean-dark)));
+  }
+
+  .bg-ocean-gradient {
+    background: linear-gradient(135deg, hsl(var(--ocean)), hsl(var(--ocean-dark)));
+  }
+
+  .bg-sand-gradient {
+    background: linear-gradient(180deg, hsl(var(--sand)), hsl(var(--background)));
+  }
+
+  .shadow-ocean {
+    box-shadow: 0 10px 40px -10px hsl(var(--ocean) / 0.25);
+  }
+
+  .shadow-soft {
+    box-shadow: 0 4px 20px -4px hsl(var(--foreground) / 0.08);
+  }
+}

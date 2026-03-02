@@ -1,0 +1,9 @@
+[
+  {"file":"/local-media/11652280-hd_1920_1080_30fps.mp4","label":"Video Hero Copacabana","category":"Vídeo","media_type":"video"},
+  {"file":"/local-media/sala.jpg","label":"Sala de Estar","category":"Sala","media_type":"image"},
+  {"file":"/local-media/quarto.jpg","label":"Quarto Principal","category":"Quarto","media_type":"image"},
+  {"file":"/local-media/cozinha.jpg","label":"Cozinha","category":"Cozinha","media_type":"image"},
+  {"file":"/local-media/varanda.jpg","label":"Varanda","category":"Varanda","media_type":"image"},
+  {"file":"/local-media/copacabana-aerial.jpg","label":"Vista Copacabana","category":"Vista","media_type":"image"},
+  {"file":"/local-media/hero-copacabana.jpg","label":"Hero Copacabana","category":"Hero","media_type":"image"}
+]
